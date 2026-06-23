@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/utility.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Spotify - Web Player : Music for everyone</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left">
+            <div class="close">
+                <img src="img/close.svg" alt="close" class="invert">
+            </div>
+            <div class="home bg-grey rounded m-1 p-1">
+                <div class="logo"><img width="120" class="invert" src="img/logo.svg" alt="logo"></div>
+                <ul>
+                    <li><img class="invert" src="img/home.svg" alt="home">Home</li>
+                    <li><img class="invert" src="img/search.svg" alt="search">Search</li>
+                </ul>
+            </div>
+            <div class="library bg-grey rounded m-1 p-1">
+                <div class="heading">
+                    <img src="img/playlist.svg" class="invert" alt="playlist">
+                    <h2>Your Library</h2>
+                </div>
+                <div class="songList">
+                    <ul>
+                    </ul>
+                </div>
+                <div class="footer">
+                    <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+                </div>
+            </div>
+        </div>
+        <div class="right bg-grey rounded">
+            <div class="header">
+                <div class="nav">
+                    <div class="flex justify-center align-center svgs">
+                        <img height="30" class="hamburger invert" src="img/hamburger.svg" alt="">
+
+                        <img class="invert" alt="Arrow left icon with duotone standard style" width="32" height="32"
+                            loading="lazy"
+                            srcset="https://ico.hugeicons.com/arrow-left-01-duotone-standard.webp 1x, https://ico.hugeicons.com/arrow-left-01-duotone-standard@2x.webp 2x, https://ico.hugeicons.com/arrow-left-01-duotone-standard@3x.webp 3x"
+                            src="img/https://ico.hugeicons.com/arrow-left-01-duotone-standard@2x.webp">
+                        <img class="invert" alt="Arrow right icon with duotone standard style" width="32" height="32"
+                            loading="lazy"
+                            srcset="https://ico.hugeicons.com/arrow-right-01-duotone-standard.webp 1x, https://ico.hugeicons.com/arrow-right-01-duotone-standard@2x.webp 2x, https://ico.hugeicons.com/arrow-right-01-duotone-standard@3x.webp 3x"
+                            src="img/https://ico.hugeicons.com/arrow-right-01-duotone-standard@2x.webp">
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="signup-btn">Sign up</button>
+                    <button class="login-btn">Log in</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h2>Spotify Playlists</h2>
+                <div class="cardContainer">
+                    
+                    
+                </div>
+            </div>
+            <div class="play-bar">
+                <div class="seekbar">
+                    <div class="circle"></div>
+                </div>
+                <div class="abovebar">
+
+                    <div class="songinfo"></div>
+                    <div class="songbuttons flex justify-center">
+                        <img id="previous" src="img/prevsong.svg" alt="prevsong">
+                        <img id="play" src="img/play.svg" alt="play">
+                        <img id="next" src="img/nextsong.svg" alt="nextsong">
+                    </div>
+                <div class="volume flex justify-center">
+                    <img class="volimg" src="img/volume.svg" alt="volume">
+                    <input class="timebar" type="range" name="volume" id="volume">
+                    </div>
+                    <div class="songtime"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
